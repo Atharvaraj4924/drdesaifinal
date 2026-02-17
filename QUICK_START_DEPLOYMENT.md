@@ -36,7 +36,7 @@ git push origin main
    ```
    NODE_ENV=production
    PORT=10000
-   MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/drdesai
+   MONGODB_URI=mongodb+srv://drdesai_admin:DrDesai2025!@cluster.mongodb.net/drdesai
    JWT_SECRET=your_super_strong_jwt_secret_here_at_least_32_characters
    CORS_ORIGIN=https://drdesaipalus.com,https://www.drdesaipalus.com
    ```
